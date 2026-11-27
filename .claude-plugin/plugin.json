@@ -1,0 +1,7 @@
+{
+  "name": "pixel-story-4k",
+  "version": "1.0.0",
+  "description": "Turn a story script and its voiceover into a 4K pixel-art animated video with Claude (character sheet first, then the animation, rendered with HyperFrames).",
+  "author": { "name": "Make With Remi", "url": "https://www.youtube.com/@makewithremi" },
+  "license": "MIT"
+}

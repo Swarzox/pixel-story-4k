@@ -1,0 +1,14 @@
+{
+  "name": "make-with-remi",
+  "owner": { "name": "Make With Remi", "url": "https://www.youtube.com/@makewithremi" },
+  "metadata": { "description": "Free Claude plugins from the Make With Remi YouTube channel." },
+  "plugins": [
+    {
+      "name": "pixel-story-4k",
+      "source": "./",
+      "description": "Turn a story script and its voiceover into a 4K pixel-art animated video (character sheet first, then the animation, rendered with HyperFrames).",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
